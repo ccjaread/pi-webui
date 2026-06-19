@@ -1,0 +1,34 @@
+{
+  "subtitle": {
+    "login": "Sign in to your account",
+    "register": "Create a new account"
+  },
+  "label": {
+    "username": "Username",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "invitationCode": "Invitation Code"
+  },
+  "placeholder": {
+    "invitationCode": "Enter your invitation code"
+  },
+  "button": {
+    "login": "Sign in",
+    "register": "Create account",
+    "loggingIn": "Signing in...",
+    "registering": "Creating account..."
+  },
+  "error": {
+    "passwordTooShort": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match",
+    "invitationRequired": "Invitation code is required",
+    "loginFailed": "Login failed",
+    "registerFailed": "Registration failed"
+  },
+  "switch": {
+    "toRegister": "Don't have an account?",
+    "toLogin": "Already have an account?",
+    "registerButton": "Register",
+    "loginButton": "Sign in"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "subtitle": {
+    "login": "登录您的账户",
+    "register": "创建新账户"
+  },
+  "label": {
+    "username": "用户名",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "invitationCode": "邀请码"
+  },
+  "placeholder": {
+    "invitationCode": "请输入邀请码"
+  },
+  "button": {
+    "login": "登录",
+    "register": "创建账户",
+    "loggingIn": "登录中...",
+    "registering": "创建中..."
+  },
+  "error": {
+    "passwordTooShort": "密码至少需要6个字符",
+    "passwordMismatch": "两次输入的密码不一致",
+    "invitationRequired": "邀请码不能为空",
+    "loginFailed": "登录失败",
+    "registerFailed": "注册失败"
+  },
+  "switch": {
+    "toRegister": "还没有账户？",
+    "toLogin": "已有账户？",
+    "registerButton": "注册",
+    "loginButton": "登录"
+  }
+}
